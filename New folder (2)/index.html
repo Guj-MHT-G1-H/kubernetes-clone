@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kubernetes Clone</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body class="bg-[#2d2d2d] text-white">
+
+    <!-- Navbar -->
+    <header class="bg-[#d8a62a]">
+        <div class="max-w-7xl mx-auto px-6">
+
+            <nav class="flex items-center justify-between py-5">
+
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center">
+                        ⚙️
+                    </div>
+                    <span class="text-2xl font-bold">
+                        kubernetes
+                    </span>
+                </div>
+
+                <!-- Menu -->
+                <ul class="hidden lg:flex items-center gap-10 font-semibold">
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Kubernetes Blog</a></li>
+                    <li><a href="#">Training</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Partners</a></li>
+                    <li><a href="#">Community</a></li>
+                    <li><a href="#">Versions</a></li>
+                    <li><a href="#">English</a></li>
+                </ul>
+
+                <button class="lg:hidden">
+                    ☰
+                </button>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-[#e0bf73] text-black">
+        <div class="max-w-7xl mx-auto px-6 py-16 flex flex-col lg:flex-row items-center justify-between gap-10">
+
+            <!-- Left -->
+            <div class="lg:w-1/2">
+
+                <h1 class="text-4xl font-medium mb-5">
+                    KubeCon + CloudNativeCon India 2026
+                </h1>
+
+                <p class="text-xl mb-4">
+                    Join us for two days of incredible opportunities to
+                    collaborate, learn and share with the cloud native
+                    community.
+                </p>
+
+                <a href="#" class="underline text-xl block mb-8">
+                    Buy your ticket now! 18 - 19 June | Mumbai, India
+                </a>
+
+                <button class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl text-2xl">
+                    Hide this notice
+                </button>
+
+            </div>
+
+            <!-- Right -->
+            <div class="lg:w-1/2 flex justify-center">
+
+                <div class="text-center">
+                    <div class="flex items-center gap-6">
+                        <div class="text-center">
+                            <div class="text-6xl mb-2">☸</div>
+                            <h3 class="text-3xl font-bold">KubeCon</h3>
+                        </div>
+
+                        <div class="w-px h-24 bg-black"></div>
+
+                        <div class="text-center">
+                            <div class="text-6xl mb-2">▣</div>
+                            <h3 class="text-3xl font-bold">
+                                CloudNativeCon
+                            </h3>
+                        </div>
+                    </div>
+
+                    <p class="mt-3 text-2xl font-semibold">
+                        India 2026
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Search -->
+    <section class="bg-[#2f2f2f] py-10">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="bg-[#1e2328] border border-gray-600 rounded-full px-8 py-5 text-gray-400 text-2xl">
+                🔍 Search this site
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Kubernetes Intro -->
+    <section class="bg-[#2f2f2f] py-20">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="flex justify-center mb-12">
+                <img src="flower.jpg" alt="diagram" class="max-w-full w-[700px]" />
+            </div>
+
+            <div class="space-y-6 text-2xl leading-relaxed">
+
+                <p>
+                    <span class="text-blue-500">
+                        Kubernetes
+                    </span>,
+                    also known as K8s, is an open source system for
+                    automating deployment, scaling, and management of
+                    containerized applications.
+                </p>
+
+                <p>
+                    It groups containers that make up an application into
+                    logical units for easy management and discovery.
+                    Kubernetes builds upon
+                    <span class="text-blue-500">
+                        15 years of experience
+                    </span>
+                    of running production workloads at Google.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section class="bg-[#2f2f2f] py-24">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid lg:grid-cols-2 gap-20">
+
+                <!-- Item -->
+                <div>
+
+                    <div class="flex justify-center mb-10">
+                        <div class="w-28 h-28 bg-blue-600 rotate-45 rounded-md">
+                        </div>
+                    </div>
+
+                    <h2 class="text-5xl mb-6">
+                        Planet scale
+                    </h2>
+
+                    <p class="text-2xl text-gray-200">
+                        Designed on the same principles that allow Google
+                        to run billions of containers a week, Kubernetes
+                        can scale without increasing your operations team.
+                    </p>
+
+                </div>
+
+                <!-- Item -->
+                <div>
+
+                    <div class="flex justify-center mb-10">
+                        <div class="grid grid-cols-5 gap-2">
+                            <div class="w-8 h-8 bg-blue-500"></div>
+                            <div class="w-8 h-8 bg-cyan-300"></div>
+                            <div class="w-8 h-8 bg-cyan-500"></div>
+                            <div class="w-8 h-8 bg-blue-500"></div>
+                            <div class="w-8 h-8 bg-cyan-300"></div>
+
+                            <div class="w-8 h-8 bg-cyan-500"></div>
+                            <div class="w-8 h-8 bg-blue-500"></div>
+                            <div class="w-8 h-8 bg-cyan-300"></div>
+                            <div class="w-8 h-8 bg-cyan-500"></div>
+                            <div class="w-8 h-8 bg-blue-500"></div>
+
+                            <div class="w-8 h-8 bg-cyan-300"></div>
+                            <div class="w-8 h-8 bg-cyan-500"></div>
+                            <div class="w-8 h-8 bg-blue-500"></div>
+                            <div class="w-8 h-8 bg-cyan-300"></div>
+                            <div class="w-8 h-8 bg-cyan-500"></div>
+                        </div>
+                    </div>
+
+                    <h2 class="text-5xl mb-6">
+                        Never outgrow
+                    </h2>
+
+                    <p class="text-2xl text-gray-200">
+                        Whether testing locally or running a global
+                        enterprise, Kubernetes flexibility grows with you
+                        to deliver your applications consistently and
+                        easily.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Upcoming Events -->
+    <section class="bg-[#4d5560] py-20">
+
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <h2 class="text-6xl font-bold mb-16 text-white">
+                Attend upcoming KubeCon + CloudNativeCon events
+            </h2>
+
+            <ul class="space-y-12 text-3xl text-white">
+
+                <li>
+                    •
+                    <a href="#" class="text-white font-bold underline">
+                        India
+                    </a>
+                    <span class="font-normal">
+                        (Mumbai, Jun 18–19)
+                    </span>
+                </li>
+
+                <li>
+                    •
+                    <a href="#" class="text-white font-bold underline">
+                        Japan
+                    </a>
+                    <span class="font-normal">
+                        (Yokohama, Jul 29–30)
+                    </span>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- Kubernetes Features Heading -->
+    <section class="bg-[#2f2f2f] py-24">
+
+        <div class="max-w-7xl mx-auto px-6 text-center">
+
+            <!-- Kubernetes Icon -->
+            <div class="flex justify-center mb-8">
+
+                <img src="https://kubernetes.io/images/favicon.png" alt="Kubernetes" class="w-16 h-16">
+
+            </div>
+
+            <h2 class="text-6xl font-light text-white mb-24">
+                Kubernetes Features
+            </h2>
+
+        </div>
+
+    </section>
+
+
+    <!-- Run K8s Anywhere -->
+    <section class="bg-[#2f2f2f] py-24">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Image -->
+            <div class="flex justify-center mb-16">
+
+                <img src="suitcase.jpg" alt="Run K8s Anywhere" class="w-56">
+
+            </div>
+
+            <!-- Content -->
+            <div>
+
+                <h2 class="text-5xl font-light mb-8">
+                    Run K8s anywhere
+                </h2>
+
+                <p class="text-2xl leading-relaxed text-gray-200 mb-10">
+
+                    Kubernetes is open source giving you the freedom to take
+                    advantage of on-premises, hybrid, or public cloud
+                    infrastructure, letting you effortlessly move workloads
+                    to where it matters to you.
+
+                </p>
+
+                <p class="text-2xl text-gray-200">
+
+                    To download Kubernetes, visit the
+                    <a href="#" class="text-blue-500 hover:underline">
+                        download
+                    </a>
+                    section.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Feature Cards Grid -->
+    <section class="bg-[#2f2f2f] py-24">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Card 1 -->
+                <div class="bg-[#4d4d4d] rounded-xl p-8">
+
+                    <h3 class="text-3xl font-semibold mb-6 underline text-center md:text-left">
+                        Automated rollouts and rollbacks
+                    </h3>
+
+                    <p class="text-xl text-gray-200 leading-relaxed">
+                        Kubernetes progressively rolls out changes to your
+                        application or its configuration, while monitoring
+                        application health to ensure it doesn't kill all your
+                        instances at the same time. If something goes wrong,
+                        Kubernetes will rollback the change for you. Take
+                        advantage of a growing ecosystem of deployment
+                        solutions.
+                    </p>
+
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-[#4d4d4d] rounded-xl p-8">
+
+                    <h3 class="text-3xl font-semibold mb-6 text-center md:text-left">
+                        Service discovery and load balancing
+                    </h3>
+
+                    <p class="text-xl text-gray-200 leading-relaxed">
+                        No need to modify your application to use an unfamiliar
+                        service discovery mechanism. Kubernetes gives Pods
+                        their own IP addresses and a single DNS name for a set
+                        of Pods, and can load-balance across them.
+                    </p>
+
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-[#4d4d4d] rounded-xl p-8">
+
+                    <h3 class="text-3xl font-semibold mb-6 text-center md:text-left">
+                        Storage orchestration
+                    </h3>
+
+                    <p class="text-xl text-gray-200 leading-relaxed">
+                        Automatically mount the storage system of your choice,
+                        whether from local storage, a public cloud provider, or
+                        a network storage system such as iSCSI or NFS.
+                    </p>
+
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-[#4d4d4d] rounded-xl p-8">
+
+                    <h3 class="text-3xl font-semibold mb-6 text-center md:text-left">
+                        Secret and configuration management
+                    </h3>
+
+                    <p class="text-xl text-gray-200 leading-relaxed">
+                        Deploy and update Secrets and application configuration
+                        without rebuilding your image and without exposing
+                        Secrets in your stack configuration.
+                    </p>
+
+                </div>
+
+
+                <div class="bg-[#4d4d4d] rounded-xl p-8">
+
+                    <h3 class="text-3xl font-semibold mb-6 text-center md:text-left">
+                        Secret and configuration management
+                    </h3>
+
+                    <p class="text-xl text-gray-200 leading-relaxed">
+                        Deploy and update Secrets and application configuration
+                        without rebuilding your image and without exposing
+                        Secrets in your stack configuration.
+                    </p>
+
+                </div>
+
+                <div class="bg-[#4d4d4d] rounded-xl p-8">
+
+                    <h3 class="text-3xl font-semibold mb-6 text-center md:text-left">
+                        Automatic bin packing </h3>
+
+                    <p class="text-xl text-gray-200 leading-relaxed">
+                        Automatically places containers based on their resource requirements and other constraints,
+                        while not sacrificing availability. Mix critical and best-effort workloads in order to drive up
+                        utilization and save even more resources.
+                    </p>
+
+                </div>
+
+
+                <div class="bg-[#4d4d4d] rounded-xl p-8">
+
+                    <h3 class="text-3xl font-semibold mb-6 text-center md:text-left">
+Batch execution                    </h3>
+
+                    <p class="text-xl text-gray-200 leading-relaxed">
+                       Automatically places containers based on their resource requirements and other constraints, while not sacrificing availability. Mix critical and best-effort workloads in order to drive up utilization and save even more resources.
+                    </p>
+
+                </div>
+
+
+                <div class="bg-[#4d4d4d] rounded-xl p-8">
+
+                    <h3 class="text-3xl font-semibold mb-6 text-center md:text-left">
+                        Secret and confSelf-healingiguration management
+                    </h3>
+
+                    <p class="text-xl text-gray-200 leading-relaxed">
+                     Kubernetes restarts containers that crash, replaces entire Pods where needed, reattaches storage in response to wider failures, and can integrate with node autoscalers to self-heal even at the node level.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Testimonials -->
+    <section class="bg-[#3a3a3a] py-16">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 text-center">
+
+                <!-- Testimonial 1 -->
+                <div>
+                    <p class="text-lg text-gray-200 mb-6">
+                        "Kubernetes is a great platform for machine learning
+                        because it comes with all the scheduling and ..."
+                    </p>
+                    <a href="#" class="text-blue-400 hover:underline text-lg">
+                        Read more
+                    </a>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div>
+                    <p class="text-lg text-gray-200 mb-6">
+                        "Kubernetes is a great solution for us. It allows us to
+                        rapidly iterate on our clients' demands. "
+                    </p>
+                    <a href="#" class="text-blue-400 hover:underline text-lg">
+                        Read more
+                    </a>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div>
+                    <p class="text-lg text-gray-200 mb-6">
+                        "We realized that we needed to learn Kubernetes better
+                        in order to fully use the potential of it. At ..."
+                    </p>
+                    <a href="#" class="text-blue-400 hover:underline text-lg">
+                        Read more
+                    </a>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div>
+                    <p class="text-lg text-gray-200 mb-6">
+                        "We made the right decisions at the right time.
+                        Kubernetes and the cloud native technologies are now
+                        ..."
+                    </p>
+                    <a href="#" class="text-blue-400 hover:underline text-lg">
+                        Read more
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CNCF Graduated Project -->
+    <section class="bg-[#4d4d4d] py-20">
+
+        <div class="max-w-7xl mx-auto px-6 text-center">
+
+            <h2 class="text-3xl mb-12">
+                We are a <span class="underline">CNCF</span> graduated project
+            </h2>
+
+            <div class="flex items-center justify-center gap-4">
+
+                <!-- CNCF Logo Mark -->
+                <svg viewBox="0 0 100 100" class="w-16 h-16 sm:w-20 sm:h-20 bg-blue-600 p-2 rounded">
+                    <rect x="0" y="0" width="100" height="100" fill="#2867b2" />
+                    <polygon points="50,15 85,50 50,50" fill="#7dd3fc" />
+                    <polygon points="50,85 15,50 50,50" fill="#7dd3fc" />
+                    <polygon points="15,50 50,15 50,50" fill="#2867b2" stroke="#7dd3fc" stroke-width="2" />
+                    <polygon points="85,50 50,85 50,50" fill="#2867b2" stroke="#7dd3fc" stroke-width="2" />
+                </svg>
+
+                <div class="text-left">
+                    <h3 class="text-3xl sm:text-4xl font-extrabold tracking-wide">
+                        CLOUD NATIVE
+                    </h3>
+                    <p class="text-lg sm:text-xl font-bold tracking-wider">
+                        COMPUTING FOUNDATION
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1c1c1c] py-12">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-10">
+
+                <!-- Left Social Icons -->
+                <div class="flex items-center gap-6 text-2xl order-1">
+                    <a href="#" class="hover:text-gray-400"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="hover:text-gray-400"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="#" class="hover:text-gray-400"><i class="fa-brands fa-stack-overflow"></i></a>
+                    <a href="#" class="hover:text-gray-400"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-gray-400"><i class="fa-brands fa-bluesky"></i></a>
+                    <a href="#" class="hover:text-gray-400"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+
+                <!-- Center Text -->
+                <div class="text-center text-gray-300 order-3 lg:order-2">
+
+                    <p class="mb-6">
+                        © 2026 The Kubernetes Authors | Documentation Distributed under CC BY 4.0
+                    </p>
+
+                    <p class="mb-6 leading-relaxed">
+                        © 2026 The Linux Foundation ®. All rights reserved. The
+                        Linux Foundation has registered trademarks and uses
+                        trademarks. For a list of trademarks of The Linux
+                        Foundation, please see our
+                        <a href="#" class="underline hover:text-white">Trademark Usage page</a>
+                    </p>
+
+                    <p>
+                        ICP license: 京ICP备17074266号-3
+                    </p>
+
+                </div>
+
+                <!-- Right Icons -->
+                <div class="flex items-center gap-6 text-2xl order-2 lg:order-3">
+                    <a href="#" class="hover:text-gray-400"><i class="fa-solid fa-laptop-code"></i></a>
+                    <a href="#" class="hover:text-gray-400"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="hover:text-gray-400"><i class="fa-brands fa-slack"></i></a>
+                    <a href="#" class="hover:text-gray-400"><i class="fa-regular fa-calendar"></i></a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
